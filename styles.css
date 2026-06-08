@@ -433,6 +433,28 @@ body.body--home-active .site-footer {
   margin-top: clamp(1.25rem, 6vh, 3rem);
 }
 
+.hero-copy.service-card {
+  width: 100%;
+  max-width: min(36rem, 100%);
+  margin-inline: auto;
+  text-align: center;
+}
+
+.hero-copy.service-card .service-title,
+.hero-copy.service-card .service-desc {
+  margin-inline: auto;
+  text-align: center;
+}
+
+.hero-copy.service-card .service-desc {
+  max-width: 56ch;
+  line-height: 2;
+}
+
+.hero-copy.service-card:hover {
+  transform: none;
+}
+
 .home-scroll-hint {
   position: absolute;
   bottom: var(--space-xl);
@@ -513,8 +535,12 @@ body.body--home-active .site-footer {
   line-height: 1.12;
   margin: 0;
   color: var(--color-text);
-  max-width: 22ch;
+  max-width: none;
   text-align: center;
+}
+
+.tagline-continued {
+  white-space: nowrap;
 }
 
 .services-grid {
